@@ -1,0 +1,108 @@
+(footprint "DENO_Ind"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b2821671-35c3-4aa7-b86c-d51029afc874")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "DENO_Ind"
+		(at -0.25 1.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ae11f36a-4c4d-4a38-8f08-c4314782ad25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f4ac0dc-85f3-4216-b0d4-58a9ddd324ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "661aa60a-6b93-490d-8522-05b892a128d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -9 -3.5)
+		(end 9 3.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7a5a9edc-f1f2-4cb5-8cc3-7d72ce3739f9")
+	)
+	(fp_rect
+		(start -9 -12.5)
+		(end 9 12.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "63280de5-3fff-4d76-8d54-d58e20790794")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.25 3.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7c167bee-7832-46e6-8e7e-d951d9ce29f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 9 0)
+		(size 2.5 2.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4f044666-5440-4aff-8bf6-e28513455c2a")
+	)
+	(pad "2" thru_hole circle
+		(at -9 0)
+		(size 2.5 2.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cf4e43bc-589a-4ce8-9966-6a0995381306")
+	)
+	(embedded_fonts no)
+)
